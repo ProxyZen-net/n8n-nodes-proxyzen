@@ -6,7 +6,8 @@
 	"homepage": "https://proxyzen.net/",
 	"keywords": ["n8n-community-node-package", "proxy", "proxies", "residential-proxies", "mobile-proxies", "socks5", "web-scraping", "proxyzen"],
 	"author": { "name": "ProxyZen", "email": "support@proxyzen.net" },
-	"repository": { "type": "git", "url": "https://github.com/ProxyZen-net/n8n-nodes-proxyzen.git" },
+	"repository": { "type": "git", "url": "git+https://github.com/ProxyZen-net/n8n-nodes-proxyzen.git" },
+	"publishConfig": { "access": "public" },
 	"scripts": {
 		"build": "n8n-node build",
 		"build:watch": "tsc --watch",
