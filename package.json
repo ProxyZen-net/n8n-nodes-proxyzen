@@ -1,0 +1,34 @@
+{
+	"name": "n8n-nodes-proxyzen",
+	"version": "0.1.0",
+	"description": "n8n node for ProxyZen: buy, renew and list IPv4/IPv6, residential and mobile proxies",
+	"license": "MIT",
+	"homepage": "https://proxyzen.net/",
+	"keywords": ["n8n-community-node-package", "proxy", "proxies", "residential-proxies", "mobile-proxies", "socks5", "web-scraping", "proxyzen"],
+	"author": { "name": "ProxyZen", "email": "support@proxyzen.net" },
+	"repository": { "type": "git", "url": "https://github.com/ProxyZen-net/n8n-nodes-proxyzen.git" },
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": ["dist"],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": ["dist/credentials/ProxyZenApi.credentials.js"],
+		"nodes": ["dist/nodes/ProxyZen/ProxyZen.node.js"]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": { "n8n-workflow": "*" }
+}
