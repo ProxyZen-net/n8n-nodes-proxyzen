@@ -136,7 +136,8 @@ export class ProxyZen implements INodeType {
 					.map((c) => ({ name: String(c.name), value: String(c.code) }));
 			},
 			async getTrafficCountries(this: ILoadOptionsFunctions): Promise<INodePropertyOptions[]> {
-				const type = this.getCurrentNodeParameter('trafficType') as string;
+				// The parameter is empty for a moment when the user switches to another resource
+				const type = (this.getCurrentNodeParameter('trafficType') as string) || 'residential';
 				const countries = list(await apiRequest.call(this, 'GET', '/traffic/countries', { qs: { type } }));
 				return [
 					{ name: 'Any Country', value: '' },

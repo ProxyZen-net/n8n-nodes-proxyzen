@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-proxyzen",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for ProxyZen: buy, renew and list IPv4/IPv6, residential and mobile proxies",
 	"license": "MIT",
 	"homepage": "https://proxyzen.net/",
